@@ -1,0 +1,6 @@
+{
+  "name": "Finora",
+  "description": "AI-powered personal expense tracker with natural language logging, receipt scanning, budget planning, and financial insights.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
